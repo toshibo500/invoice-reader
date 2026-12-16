@@ -1,16 +1,17 @@
 services:
   app:
-    image: node:24
+    build: .
     working_dir: /app
     command: sleep infinity
     volumes:
       - .:/app
       - node_modules:/app/node_modules
     env_file: .env
+    environment:
+      PLAYWRIGHT_BROWSERS_PATH: "0"
     depends_on:
       db:
         condition: service_healthy
-
   db:
     image: postgres:17
     environment:

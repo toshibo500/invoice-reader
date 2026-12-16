@@ -1,0 +1,63 @@
+{
+  "id": "03-mixed-rate",
+  "title": "8%と10%の混在",
+  "expected_review": [],
+  "invoice": {
+    "vendor_name": "株式会社さくらオフィスサプライ",
+    "registration_number": "T3010001000003",
+    "invoice_number": "SK-88123",
+    "issue_date": "2026-12-05",
+    "due_date": "2027-01-31",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "西支店",
+      "account_type": "普通",
+      "account_number": "3456789",
+      "account_holder": "カ）サクラオフィスサプライ"
+    },
+    "lines": [
+      {
+        "description": "コピー用紙 A4（5000枚）",
+        "quantity": 4,
+        "unit_price": 3200,
+        "amount": 12800,
+        "tax_rate": 10
+      },
+      {
+        "description": "ボールペン（10本入）",
+        "quantity": 6,
+        "unit_price": 880,
+        "amount": 5280,
+        "tax_rate": 10
+      },
+      {
+        "description": "来客用ペットボトル茶（24本）",
+        "quantity": 3,
+        "unit_price": 2160,
+        "amount": 6480,
+        "tax_rate": 8
+      },
+      {
+        "description": "コーヒー豆 1kg",
+        "quantity": 2,
+        "unit_price": 2980,
+        "amount": 5960,
+        "tax_rate": 8
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 18080,
+        "tax": 1808
+      },
+      {
+        "rate": 8,
+        "subtotal": 12440,
+        "tax": 995
+      }
+    ],
+    "total": 33323,
+    "unreadable": []
+  }
+}

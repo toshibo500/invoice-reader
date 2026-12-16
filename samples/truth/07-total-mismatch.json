@@ -1,0 +1,46 @@
+{
+  "id": "07-total-mismatch",
+  "title": "合計が合わない",
+  "expected_review": [
+    "total_mismatch"
+  ],
+  "invoice": {
+    "vendor_name": "株式会社さくらオフィスサプライ",
+    "registration_number": "T3010001000003",
+    "invoice_number": "SK-88130",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "西支店",
+      "account_type": "普通",
+      "account_number": "3456789",
+      "account_holder": "カ）サクラオフィスサプライ"
+    },
+    "lines": [
+      {
+        "description": "Webサイト改修（11月分）",
+        "quantity": 1,
+        "unit_price": 180000,
+        "amount": 180000,
+        "tax_rate": 10
+      },
+      {
+        "description": "バナー制作",
+        "quantity": 3,
+        "unit_price": 15000,
+        "amount": 45000,
+        "tax_rate": 10
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 225000,
+        "tax": 22500
+      }
+    ],
+    "total": 248500,
+    "unreadable": []
+  }
+}

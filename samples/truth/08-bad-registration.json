@@ -1,0 +1,46 @@
+{
+  "id": "08-bad-registration",
+  "title": "登録番号が12桁",
+  "expected_review": [
+    "registration_format"
+  ],
+  "invoice": {
+    "vendor_name": "あおば印刷株式会社",
+    "registration_number": "T201000100002",
+    "invoice_number": "A-0470",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "東口支店",
+      "account_type": "普通",
+      "account_number": "2345678",
+      "account_holder": "アオバインサツ（カ"
+    },
+    "lines": [
+      {
+        "description": "Webサイト改修（11月分）",
+        "quantity": 1,
+        "unit_price": 180000,
+        "amount": 180000,
+        "tax_rate": 10
+      },
+      {
+        "description": "バナー制作",
+        "quantity": 3,
+        "unit_price": 15000,
+        "amount": 45000,
+        "tax_rate": 10
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 225000,
+        "tax": 22500
+      }
+    ],
+    "total": 247500,
+    "unreadable": []
+  }
+}

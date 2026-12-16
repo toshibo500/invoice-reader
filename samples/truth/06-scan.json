@@ -1,0 +1,44 @@
+{
+  "id": "06-scan",
+  "title": "スキャン風（文字データなし）",
+  "expected_review": [],
+  "invoice": {
+    "vendor_name": "あおば印刷株式会社",
+    "registration_number": "T2010001000002",
+    "invoice_number": "A-0461",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-25",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "東口支店",
+      "account_type": "普通",
+      "account_number": "2345678",
+      "account_holder": "アオバインサツ（カ"
+    },
+    "lines": [
+      {
+        "description": "チラシ印刷（B5・両面）",
+        "quantity": 2000,
+        "unit_price": 18,
+        "amount": 36000,
+        "tax_rate": 10
+      },
+      {
+        "description": "デザイン修正",
+        "quantity": 1,
+        "unit_price": 8000,
+        "amount": 8000,
+        "tax_rate": 10
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 44000,
+        "tax": 4400
+      }
+    ],
+    "total": 48400,
+    "unreadable": []
+  }
+}

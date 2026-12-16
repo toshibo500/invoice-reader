@@ -1,0 +1,50 @@
+[
+  {
+    "id": "V001",
+    "name": "株式会社みなとデザイン",
+    "registration_number": "T1010001000001",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "本店",
+      "account_type": "普通",
+      "account_number": "1234567",
+      "account_holder": "カ）ミナトデザイン"
+    }
+  },
+  {
+    "id": "V002",
+    "name": "あおば印刷株式会社",
+    "registration_number": "T2010001000002",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "東口支店",
+      "account_type": "普通",
+      "account_number": "2345678",
+      "account_holder": "アオバインサツ（カ"
+    }
+  },
+  {
+    "id": "V003",
+    "name": "株式会社さくらオフィスサプライ",
+    "registration_number": "T3010001000003",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "西支店",
+      "account_type": "普通",
+      "account_number": "3456789",
+      "account_holder": "カ）サクラオフィスサプライ"
+    }
+  },
+  {
+    "id": "V004",
+    "name": "合同会社ひかりシステム",
+    "registration_number": "T4010001000004",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "本店",
+      "account_type": "普通",
+      "account_number": "4567890",
+      "account_holder": "ド）ヒカリシステム"
+    }
+  }
+]

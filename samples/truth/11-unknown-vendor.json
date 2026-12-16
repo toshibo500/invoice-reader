@@ -1,0 +1,46 @@
+{
+  "id": "11-unknown-vendor",
+  "title": "マスタにない請求元",
+  "expected_review": [
+    "unknown_vendor"
+  ],
+  "invoice": {
+    "vendor_name": "株式会社つばさ商事",
+    "registration_number": "T5010001000005",
+    "invoice_number": "TB-0001",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-31",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "本店",
+      "account_type": "普通",
+      "account_number": "1234567",
+      "account_holder": "カ）ミナトデザイン"
+    },
+    "lines": [
+      {
+        "description": "Webサイト改修（11月分）",
+        "quantity": 1,
+        "unit_price": 180000,
+        "amount": 180000,
+        "tax_rate": 10
+      },
+      {
+        "description": "バナー制作",
+        "quantity": 3,
+        "unit_price": 15000,
+        "amount": 45000,
+        "tax_rate": 10
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 225000,
+        "tax": 22500
+      }
+    ],
+    "total": 247500,
+    "unreadable": []
+  }
+}

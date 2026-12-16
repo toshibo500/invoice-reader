@@ -1,0 +1,44 @@
+{
+  "id": "05-rounding",
+  "title": "端数を四捨五入",
+  "expected_review": [],
+  "invoice": {
+    "vendor_name": "合同会社ひかりシステム",
+    "registration_number": "T4010001000004",
+    "invoice_number": "HS-2026-113",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-28",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "本店",
+      "account_type": "普通",
+      "account_number": "4567890",
+      "account_holder": "ド）ヒカリシステム"
+    },
+    "lines": [
+      {
+        "description": "システム利用料",
+        "quantity": 1,
+        "unit_price": 33333,
+        "amount": 33333,
+        "tax_rate": 10
+      },
+      {
+        "description": "追加ストレージ",
+        "quantity": 3,
+        "unit_price": 1155,
+        "amount": 3465,
+        "tax_rate": 10
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 36798,
+        "tax": 3680
+      }
+    ],
+    "total": 40478,
+    "unreadable": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "09-due-before-issue",
+  "title": "支払期日が発行日より前",
+  "expected_review": [
+    "due_before_issue"
+  ],
+  "invoice": {
+    "vendor_name": "合同会社ひかりシステム",
+    "registration_number": "T4010001000004",
+    "invoice_number": "HS-2026-120",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-11-20",
+    "bank": {
+      "bank_name": "サンプル銀行",
+      "branch_name": "本店",
+      "account_type": "普通",
+      "account_number": "4567890",
+      "account_holder": "ド）ヒカリシステム"
+    },
+    "lines": [
+      {
+        "description": "Webサイト改修（11月分）",
+        "quantity": 1,
+        "unit_price": 180000,
+        "amount": 180000,
+        "tax_rate": 10
+      },
+      {
+        "description": "バナー制作",
+        "quantity": 3,
+        "unit_price": 15000,
+        "amount": 45000,
+        "tax_rate": 10
+      }
+    ],
+    "tax_summary": [
+      {
+        "rate": 10,
+        "subtotal": 225000,
+        "tax": 22500
+      }
+    ],
+    "total": 247500,
+    "unreadable": []
+  }
+}
