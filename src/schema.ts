@@ -9,11 +9,11 @@ export const BankSchema = z.object({
 });
 
 export const LineSchema = z.object({
-  description: z.string(),
+  description: z.string().describe("品目名。軽減税率を示す※などの記号は含めない"),  
   quantity: z.number(),
   unit_price: z.number().int(),
   amount: z.number().int(),
-  tax_rate: z.number(), // 8 または 10。値のチェックは検証ルールで行う
+  tax_rate: z.number().describe("税率をパーセントの数値で。10%なら10、8%なら8"),
 });
 
 export const InvoiceSchema = z.object({
@@ -25,7 +25,7 @@ export const InvoiceSchema = z.object({
   bank: BankSchema.nullable(),
   lines: z.array(LineSchema),
   tax_summary: z.array(z.object({
-    rate: z.number(),
+    rate: z.number().describe("税率をパーセントの数値で。10%なら10、8%なら8"),
     subtotal: z.number().int(),
     tax: z.number().int(),
   })),
