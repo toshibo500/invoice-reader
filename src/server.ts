@@ -217,6 +217,8 @@ app.post("/invoices/:id/register-vendor", async (c) => {
   const { issues, vendor } = validate(inv, await loadVendors());
   await pool.query(`update invoices set issues = $2, vendor_id = $3, status = $4 where id = $1`,
     [row.id, JSON.stringify(issues), vendor?.id ?? null, issues.length ? "needs_review" : "extracted"]);
+  await pool.query(`insert into processing_logs (invoice_id, step, detail) values ($1, 'register_vendor', $2)`,
+    [row.id, JSON.stringify({ vendor_id: id, name: inv.vendor_name, account_number: b.account_number })]);
   return c.redirect(`/invoices/${row.id}`);
 });
 
