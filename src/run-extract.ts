@@ -29,3 +29,12 @@ for (const id of ids) {
     console.error(`✗ ${id}`, e instanceof Error ? e.message : e);
   }
 }
+
+const { values } = parseArgs({ options: {
+  model: { type: "string", default: "gpt-4.1-mini" },
+  detail: { type: "string", default: "low" },
+  only: { type: "string" },
+  run: { type: "string", default: "1" },
+}});
+// （中略）
+const outDir = `samples/out/extracted/${model}-${detail}-run${values.run}`;

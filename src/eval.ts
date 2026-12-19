@@ -37,11 +37,13 @@ for (const f of files) {
 
   // 1. 読み取りの正答率（グループごと）
   let ok = 0;
+  const misses: string[] = [];                                    // ← ①追加
   for (const [k, v] of Object.entries(expected)) {
     const g = groupOf(k);
     acc[g] ??= { ok: 0, all: 0 };
     acc[g].all++;
     if (norm(got[k]) === norm(v)) { acc[g].ok++; ok++; }
+    else misses.push(`${k}: 正解=${JSON.stringify(v)} 読み取り=${JSON.stringify(got[k])}`);  // ← ②追加
   }
 
   // 2. 要確認の判定（AIの読み取り → 検証ルール）
@@ -59,7 +61,7 @@ for (const f of files) {
   cost += r.cost_jpy ?? 0;
   ms += r.ms;
   cases.push({ id: truth.id, 項目: `${ok}/${Object.keys(expected).length}`, 判定: judge,
-    要確認: codes.join(","), 入力トークン: r.usage.input, ms: r.ms });
+    要確認: codes.join(","), 入力トークン: r.usage.input, ms: r.ms, misses });
 }
 
 const pct = (a: number, b: number) => (b ? `${((a / b) * 100).toFixed(1)}%` : "-");
